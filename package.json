@@ -1,0 +1,36 @@
+{
+  "name": "eventin-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Eventin WordPress plugin — manage events, attendees, speakers, schedules, orders and more via Claude Desktop, Codex, or any MCP-compatible AI assistant.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "eventin-mcp": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "eventin",
+    "wordpress",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "events",
+    "event-management"
+  ],
+  "author": "Arraytics",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arraytics/eventin-mcp"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.0"
+  }
+}
